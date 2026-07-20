@@ -1,0 +1,12 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    always_use_package_imports: true
+    require_trailing_commas: true
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-raw-types: true
